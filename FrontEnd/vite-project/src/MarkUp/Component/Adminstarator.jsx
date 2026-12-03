@@ -1,6 +1,5 @@
 import React from 'react';
 import { useAuth } from '../../Context/AuthContxt';
-//import AdminMenu from "../Component/Admin/AdminMenu";
 import RecycleMenu from "../Component/Admin/Recyclemenu";
 import LoginForm from '../Component/LoginForm/LoginForm';
 import AdminDashBoard from './AdminDashBoard';

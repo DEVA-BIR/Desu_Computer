@@ -1,3 +1,4 @@
+
 const mysql = require("mysql2/promise");
 
 const dbConfig = {
@@ -6,7 +7,12 @@ const dbConfig = {
   user: process.env.DB_USER,
   password: process.env.DB_PASS,
   database: process.env.DB_NAME,
-  port: Number(process.env.DB_PORT),
+  port: Number(process.env.DB_PORT) || 4000,
+
+  // TiDB Cloud secure connection
+  ssl: {
+    minVersion: "TLSv1.2",
+  },
 };
 
 const pool = mysql.createPool(dbConfig);

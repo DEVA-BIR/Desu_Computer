@@ -18,7 +18,7 @@ app.use(express.urlencoded({ extended: true }));
 // =========================
 const allowedOrigins = [
   "http://localhost:4540",
-  "https://computer-solution-psi-self.vercel.app"
+  "https://desu-computer-one-five.vercel.app"
 ];
 
 app.use(
